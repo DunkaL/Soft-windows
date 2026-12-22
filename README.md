@@ -1,47 +1,37 @@
 # Soft-windows
 
-**Landing page for a company manufacturing and installing soft windows from PVC film** for
-gazebos, verandas, terraces, cafes and restaurants.
+**Landing page for a company manufacturing and installing soft windows from PVC
+film** for gazebos, verandas, terraces, cafes and restaurants.
 
 [![Demo](https://img.shields.io/badge/🌐_Live_Demo-https://dunkal.github.io/Soft--windows/-brightgreen?style=for-the-badge)](https://dunkal.github.io/Soft-windows/)
-
----
 
 ## 📸 Screenshots
 
 <details>
 <summary><strong>🖼 Click to expand screenshots</strong></summary>
 
-### Main page
-
 ![Main page](screenshot.png)
 
-<details>
-<summary><strong>📱 Additional screens (click to expand)</strong></summary>
 </details>
-
-</details>
-
----
 
 ## 🛠 Technologies
 
 ### Frontend
 
-| Technology                     | Purpose                                                 |
-| ------------------------------ | ------------------------------------------------------- |
-| **HTML5**                      | Semantic markup, Open Graph, Schema.org                 |
-| **CSS3**                       | Flexbox, Grid, CSS Variables, Media Queries, Animations |
-| **Vanilla JavaScript (ES6+)**  | Modular architecture, no frameworks                     |
+| Technology                    | Purpose                                                 |
+| ----------------------------- | ------------------------------------------------------- |
+| **HTML5**                     | Semantic markup, Open Graph, Schema.org                 |
+| **CSS3**                      | Flexbox, Grid, CSS Variables, Media Queries, Animations |
+| **Vanilla JavaScript (ES6+)** | Modular architecture, no frameworks                     |
 
 ### Libraries & Plugins
 
-| Library              | Version | Usage                                             |
-| -------------------- | ------- | ------------------------------------------------- |
-| **GSAP (TweenMax)**  | 3.x     | Smooth animations, parallax, scroll triggers      |
-| **Winwheel.js**      | 1.x     | Interactive "Wheel of Fortune" with prizes        |
-| **IcoMoon**          | —       | Custom icon font                                  |
-| **Blazy / LazyLoad** | —       | Lazy image loading (data-src)                     |
+| Library              | Version | Usage                                        |
+| -------------------- | ------- | -------------------------------------------- |
+| **GSAP (TweenMax)**  | 3.x     | Smooth animations, parallax, scroll triggers |
+| **Winwheel.js**      | 1.x     | Interactive "Wheel of Fortune" with prizes   |
+| **IcoMoon**          | —       | Custom icon font                             |
+| **Blazy / LazyLoad** | —       | Lazy image loading (data-src)                |
 
 ### Fonts
 
@@ -89,9 +79,6 @@ Soft-windows/
     └── icomoon.*
 ```
 
----
-
 ## 📄 License
 
-All rights to content (texts, images, brand) belong to their respective
-owners.
+All rights to content (texts, images, brand) belong to their respective owners.
