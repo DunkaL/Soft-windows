@@ -33,12 +33,6 @@ film** for gazebos, verandas, terraces, cafes and restaurants.
 | **IcoMoon**          | —       | Custom icon font                             |
 | **Blazy / LazyLoad** | —       | Lazy image loading (data-src)                |
 
-### Fonts
-
-- **Roboto** (400, 700, 900) — main font
-- **Roboto Slab** (700) — headings
-- **IcoMoon** — UI icons
-
 ### Optimization & Quality
 
 - CSS (`style.min.css`) and JS (`script.min.js`) minification
@@ -47,11 +41,6 @@ film** for gazebos, verandas, terraces, cafes and restaurants.
 - Lazy-loading images (`b-lazy` class)
 - Responsive images (separate src for desktop/mobile)
 - Semantic markup, accessibility (ARIA, alt, labels)
-
-### Development Tools
-
-- Vanilla JS modular system (IIFE / Webpack-like bundle in `script.min.js`)
-- No Node.js / package managers — pure static project
 
 ## 📁 Project Structure
 
